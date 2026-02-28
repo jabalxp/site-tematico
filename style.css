@@ -1,0 +1,81 @@
+*{
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Verdana;
+    background-color: lightgray;
+    margin: 0;
+    padding: 0;
+}
+
+header {
+    background-color: rgb(172, 172, 230);
+    color: white;
+    text-align: center;
+    padding: 25px;
+}
+
+nav {
+    background-color: rgba(88, 88, 197, 0.808);
+    padding: 12px;
+}
+
+nav ul {
+    display: flex;
+    list-style: none;
+    margin: 0;
+}
+
+nav ul li {
+    margin-right: 20px;
+}
+
+nav ul li a {
+    color: white;
+    text-decoration: none;
+    padding: 5px 10px;
+}
+
+nav ul li a:hover {
+    background-color: rgba(88, 88, 197, 0.808);
+}
+
+main {
+    max-width: 800px;
+    margin: auto;
+    padding: 20px;
+}
+
+main h2 {
+    color: rgba(88, 88, 197, 0.808);
+    margin-bottom: 20px;
+}
+
+article {
+    background-color: white;
+    margin-bottom: 20px;
+    padding: 15px;
+    border: 2px solid black;
+    border-radius: 5px;
+}
+
+article img {
+    width: 100%;
+    border-radius: 3px;
+}
+
+article h3 {
+    color: rgba(88, 88, 197, 0.808);
+    margin-top: 10px;
+}
+
+footer {
+    background-color: rgba(88, 88, 197, 0.808);
+    color: white;
+    text-align: center;
+    padding: 15px;
+    position: fixed;
+    bottom: 0;
+    width: 100%;
+}
